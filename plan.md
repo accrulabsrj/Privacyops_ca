@@ -63,4 +63,3 @@ Day 4: DPIA + chart
 Day 5: AI Pre-flight  
 Day 6: polish + sample PDFs  
 Day 7: dry run
-
